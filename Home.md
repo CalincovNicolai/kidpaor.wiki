@@ -26,3 +26,16 @@ The projects intends to go through all the stages of a product development to fi
 
 The main target group is parents that have active kids and want to manage their time and activities in a single platform. Second target group is activity organizers that are interested in promoting the activities they organize for kids and get as many children involved as possible.
 Activity organizers are customers authorised to make payments.
+
+## Future Plans
+* Design / UX / UI
+* Backend
+* Efficient Communication
+* Frontend
+* QA / Unit Testing
+* Soft Skills
+* Mobile
+* Project Management / Agile
+* DevOps
+* IoT
+* Public Speaking
