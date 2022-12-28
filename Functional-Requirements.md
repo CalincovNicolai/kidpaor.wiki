@@ -21,5 +21,5 @@
 | 1 | As an event organizer, I want to be able to create and manage multiple events within the system, so that I can efficiently plan and execute my events | $1600 |
 | 2 | As an event organizer, I want to see details about the kids that are attending my own events | $12 |
 | 3 | As an event organizer, I want to give final result of the kids after event ends | $12 |
-| 4 | As an event organizer, I want to have registration forms for my events, so that I can gather the necessary information from attendees. | $1 |
-| 5 | As an event organizer, I want to be able to process and track event ticket sales, so that I can manage my event's revenue and attendee list | $1 |
+| 4 | As an event organizer, I want to have registration forms for my events, so that I can gather the necessary information from attendees | $1 |
+| 5 | As an event organizer, I want to be able to track events, so that I can manage attendee list | $1 |
