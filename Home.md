@@ -1,4 +1,4 @@
-# Useful Links
+# Contents
 * [Repository](https://github.com/CalincovNicolai/kidpaor)
 * [README](https://github.com/CalincovNicolai/kidpaor/blob/master/README.md)
 * [GitHub Page](https://calincovnicolai.github.io/kidpaor/)
