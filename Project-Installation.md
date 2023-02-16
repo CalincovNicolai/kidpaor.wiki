@@ -14,7 +14,7 @@
 * yarn
 
 ## Start of the project
-Initialize database
+[Initialize Database](https://github.com/CalincovNicolai/kidpaor/wiki/Database-Migration)
 
 ## Rider
 * Clone git repo
