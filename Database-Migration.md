@@ -7,3 +7,5 @@
 ## Migrations
 * Use .NET Entity Framework to handle migrations
 * For adding a migration use cmd -> dotnet ef migrations add <NameOfTheMigration>
+* Update then the database using cmd -> dotnet ef database update
+* For removing a migration use cmd -> dotnet ef migrations remove (will remove the latest migration)
