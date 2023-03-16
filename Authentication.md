@@ -1,4 +1,4 @@
-## Frontend Backend Integration
+## Auth
 
 The users are of 2 types: parents and organizers.
 Each user can access specific page that depends to its role.
