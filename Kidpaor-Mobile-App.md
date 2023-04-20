@@ -12,6 +12,10 @@ A realtime messenger that every user of Kidpaor is able to use it.
 Application requires Internet connectivity. It automatically detects whether Internet is provided or not and blocks current screen with an alert.
 Was used observe_internet_connectivity and connectivity_plus package to manage it.
 
+## Caching
+
+Application caches the data from login textfields that permits a faster login after logout or quiting the app.
+
 ## Features
 1. **Login Feature**
 2. **Register Feature**
