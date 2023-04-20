@@ -24,3 +24,10 @@ Application caches the data from login textfields that permits a faster login af
 
 ## UI
 
+![image](https://user-images.githubusercontent.com/77538373/233476373-9b826b60-5fb8-4a01-851d-83d9dc107971.png)
+![image](https://user-images.githubusercontent.com/77538373/233476467-e6cd9958-d66d-4593-bdc3-6dfaee74c061.png)
+![image](https://user-images.githubusercontent.com/77538373/233476667-7bc9cd67-9ef3-451a-ba1b-09595f6a51fa.png)
+
+
+
+
