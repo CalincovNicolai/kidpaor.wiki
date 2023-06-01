@@ -2,6 +2,8 @@
 
 This IoT code implements a simple application that retrieves data from an API and displays it on an ILI9341 TFT display. The code is written in Arduino and utilizes several libraries such as WiFi, HTTPClient, ArduinoJson, Adafruit_GFX, and Adafruit_ILI9341.
 
+![image](https://github.com/CalincovNicolai/kidpaor/assets/77538373/e39f1d3e-58b9-4e48-98b5-b6d85f520930)
+
 ### Inputs
 
 Button Input: A push button connected to pin 5 is used as an input to trigger the retrieval of data from the API.
