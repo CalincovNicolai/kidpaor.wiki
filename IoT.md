@@ -27,6 +27,37 @@ TFT Display: An ILI9341 TFT display is used as the output device to show the ret
 * Adafruit_GFX Library: The Adafruit_GFX library provides graphics functions used for TFT display interaction.
 * Adafruit_ILI9341 Library: The Adafruit_ILI9341 library is specifically designed to drive the ILI9341 TFT display and provides the necessary functions for display initialization, text rendering, etc.
 
+### How to Connect
+
+To connect the hardware components for this IoT code, follow these steps:
+
+1. ILI9341 TFT Display:
+
+* Connect the VCC pin of the display to a 5V power source.
+* Connect the GND pin of the display to the ground (GND) of your Arduino.
+* Connect the TFT_CS pin of the display to pin 15 of your Arduino.
+* Connect the TFT_DC pin of the display to pin 2 of your Arduino.
+* Optionally, connect the TFT_RST pin of the display to a digital pin of your Arduino if you want to perform a reset.
+
+2. Push Button:
+
+* Connect one terminal of the push button to the ground (GND) of your Arduino.
+* Connect the other terminal of the push button to pin 5 of your Arduino.
+* Add a pull-up resistor between pin 5 and the 5V power source. This can be achieved by connecting a resistor (typically 10k ohms) between pin 5 and the 5V power source.
+
+3. Wi-Fi Connectivity:
+
+* Connect your Arduino board to a Wi-Fi module or an ESP8266/ESP32 board that supports Wi-Fi connectivity.
+* Depending on the board/module you are using, follow the appropriate connections for establishing a Wi-Fi connection. This typically involves connecting the required pins (e.g., RX, TX) for serial communication with the Wi-Fi module.
+
+4. Serial Communication:
+
+* Connect the RX pin of your Arduino to the TX pin of the Wi-Fi module.
+* Connect the TX pin of your Arduino to the RX pin of the Wi-Fi module.
+* Make sure to power your Arduino board separately with a suitable power source (e.g., USB connection or external power supply).
+
+Once you have connected the hardware components as described above, you can upload the code to your Arduino board and run the IoT application. The code will establish a Wi-Fi connection, retrieve data from the specified API endpoint, and display it on the ILI9341 TFT display. Pressing the push button will trigger the next location to be fetched and displayed on the TFT display.
+
 ## Demo
 
 This code demonstrates a basic IoT application where data is fetched from an API and displayed on a TFT display, allowing users to interact with the system by pressing a button to request the next location.
