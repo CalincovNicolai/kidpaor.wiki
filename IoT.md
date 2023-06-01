@@ -26,3 +26,9 @@ TFT Display: An ILI9341 TFT display is used as the output device to show the ret
 * ArduinoJson Library: The ArduinoJson library is utilized to parse the JSON response from the API and extract the desired data.
 * Adafruit_GFX Library: The Adafruit_GFX library provides graphics functions used for TFT display interaction.
 * Adafruit_ILI9341 Library: The Adafruit_ILI9341 library is specifically designed to drive the ILI9341 TFT display and provides the necessary functions for display initialization, text rendering, etc.
+
+## Demo
+
+This code demonstrates a basic IoT application where data is fetched from an API and displayed on a TFT display, allowing users to interact with the system by pressing a button to request the next location.
+
+[App Demo](https://wokwi.com/projects/366319509313297409)
